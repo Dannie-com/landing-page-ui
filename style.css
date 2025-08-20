@@ -1,0 +1,168 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.announcement-bar {
+  background: #356e48; 
+  color: white;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 8px 0;
+  font-weight: bold;
+}
+
+.announcement-track {
+  display: inline-block;
+  padding-left: 100%;
+  animation: slide 12s linear infinite;
+}
+
+.announcement-track span {
+  margin-right: 50px;
+}
+
+@keyframes slide {
+  from { transform: translateX(0%); }
+  to { transform: translateX(-100%); }
+}
+
+
+.navbar-light-green {
+  background-color: #83e2b2;
+}
+
+
+.hero-section {
+  background: linear-gradient(rgba(72, 228, 189, 0.4), rgba(44, 240, 103, 0.4)),
+  url('https://media.istockphoto.com/id/2156385097/photo/hispanic-latin-american-couple-software-engineer-developer-use-computer-work-on-program.webp?a=1&b=1&s=612x612&w=0&k=20&c=psBKOkLwPrbjDdy0aEy0I6g8AFXM7GxeVrzGCd6uTuw=') center/cover no-repeat;
+  min-height: 70vh;
+  padding: 80px;
+  margin: 40px; 
+  color: white;
+}
+
+.hero-section h2 {
+  font-size: 2.5rem;
+}
+
+.search-bar input {
+  border-radius: 30px 0 0 30px;
+  padding: 10px 15px;
+}
+
+.search-bar button {
+  border-radius: 0 30px 30px 0;
+}
+
+/* ========== Courses ========== */
+.course-card img {
+  border-radius: 10px 10px 0 0;
+}
+
+.price-badge {
+  background-color: #00a650;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.stars {
+  color: gold;
+}
+
+
+.about-section {
+  position: relative;
+  background-image: linear-gradient(rgba(72, 228, 189, 0.4), rgba(44, 240, 103, 0.4)), 
+    url("https://plus.unsplash.com/premium_photo-1664461662789-b72903263bad?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c3R1ZGVudHxlbnwwfHwwfHx8MA%3D%3D");
+  background-size: cover;
+  background-position: center;
+  color: #000; 
+}
+
+.about-overlay {
+  background-color: rgba(216, 213, 213, 0.3); 
+  padding: 50px 0;
+  color: #000; 
+}
+
+.about-section h3,
+.about-section p {
+  max-width: 500px;
+}
+
+
+.student-feedback {
+  padding: 50px;
+  background-color: #f9f9f9;
+}
+
+
+
+.newsletter-section {
+  background-color: #c8e6c9;
+  padding: 50px 0;
+}
+
+footer h6 {
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+}
+
+
+
+/* Tablet and below */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 40px 20px;
+    margin: 20px;
+    text-align: center;
+  }
+
+  .hero-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .search-bar {
+    flex-direction: column;
+  }
+
+  .search-bar input, 
+  .search-bar button {
+    width: 100%;
+    border-radius: 30px;
+    margin-bottom: 10px;
+  }
+
+ 
+  .newsletter-section form {
+    flex-direction: column;
+  }
+
+  .newsletter-section input,
+  .newsletter-section button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+
+@media (max-width: 576px) {
+  
+  .stats .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  footer .col-md-3 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+}
